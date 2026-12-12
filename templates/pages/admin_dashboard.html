@@ -1,0 +1,80 @@
+<div id="admin-dashboard-page" class="page premium-gradient">
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 w-full flex flex-col md:flex-row gap-6 animate-slide-up h-full">
+
+        <aside class="md:w-1/3 lg:w-1/4 flex flex-col gap-4">
+            <div class="premium-card rounded-2xl p-6 h-full border border-rose-500/20">
+                <div class="text-center mb-6 pb-6 border-b border-white/10">
+                    <div
+                        class="bg-rose-500/20 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-3 border border-rose-500/30">
+                        <i data-lucide="shield-check" class="w-8 h-8 text-rose-400"></i>
+                    </div>
+                    <h3 class="font-bold text-white text-lg">Panel Admin</h3>
+                    <p class="text-xs text-gray-400 mt-1">Hak Akses Penuh</p>
+                </div>
+
+                <div class="space-y-3">
+                    <button onclick="navigateTo('admin-users')"
+                        class="w-full bg-white/5 hover:bg-rose-500/20 border border-white/10 hover:border-rose-500/50 text-white font-medium py-3 px-4 rounded-xl transition-all flex items-center gap-3 text-sm text-left">
+                        <i data-lucide="users" class="w-5 h-5 text-gray-400"></i>
+                        Kelola Data User
+                    </button>
+
+                    <button onclick="navigateTo('admin-history')"
+                        class="w-full bg-white/5 hover:bg-rose-500/20 border border-white/10 hover:border-rose-500/50 text-white font-medium py-3 px-4 rounded-xl transition-all flex items-center gap-3 text-sm text-left">
+                        <i data-lucide="database" class="w-5 h-5 text-gray-400"></i>
+                        Kelola Riwayat Prediksi
+                    </button>
+
+                    <button onclick="navigateTo('dashboard')"
+                        class="w-full bg-black/40 hover:bg-orange-500/20 border border-white/10 hover:border-orange-500/50 text-gray-300 hover:text-white font-medium py-3 px-4 rounded-xl transition-all flex items-center gap-3 text-sm text-left mt-4">
+                        <i data-lucide="scan-line" class="w-5 h-5 text-orange-400"></i>
+                        Mode Deteksi (Tes Sistem)
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <div class="md:w-2/3 lg:w-3/4 flex flex-col gap-4">
+
+            <div
+                class="bg-gradient-to-r from-rose-900/40 to-black/40 border border-white/10 rounded-2xl p-6 md:p-8 flex items-center justify-between">
+                <div>
+                    <h2 class="text-2xl font-bold text-white mb-2">Selamat Datang, Administrator! 👑</h2>
+                    <p class="text-gray-400 text-sm leading-relaxed max-w-lg">
+                        Pantau seluruh aktivitas pemindaian YOLO dan kelola akun pedagang di Pasar Tradisional Krian
+                        secara <i>real-time</i> melalui panel kontrol ini.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <div class="premium-card rounded-2xl p-6 flex flex-col justify-center">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="bg-blue-500/20 p-3 rounded-xl border border-blue-500/30">
+                            <i data-lucide="users-2" class="w-6 h-6 text-blue-400"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-gray-400 text-xs sm:text-sm font-medium mb-1 uppercase tracking-wider">Total
+                            Pengguna (Pengepul/Pedagang)</p>
+                        <h3 id="stat-total-users" class="text-3xl font-bold text-white">Memuat...</h3>
+                    </div>
+                </div>
+
+                <div class="premium-card rounded-2xl p-6 flex flex-col justify-center">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="bg-green-500/20 p-3 rounded-xl border border-green-500/30">
+                            <i data-lucide="bar-chart-3" class="w-6 h-6 text-green-400"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-gray-400 text-xs sm:text-sm font-medium mb-1 uppercase tracking-wider">Total
+                            Pemindaian Sistem</p>
+                        <h3 id="stat-total-scans" class="text-3xl font-bold text-white">Memuat...</h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+</div>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klasifikasi Kematangan Tomat</title>
+
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div id="app" class="flex flex-col h-screen">
+
+        {% include 'components/header.html' %}
+
+        <div class="flex-1 flex flex-col overflow-hidden relative">
+            {% include 'pages/beranda.html' %}
+            {% include 'pages/tentang.html' %}
+            {% include 'pages/login.html' %}
+            {% include 'pages/dashboard.html' %}
+            {% include 'pages/hasil.html' %}
+            {% include 'pages/riwayat.html' %}
+
+            {% include 'pages/admin_dashboard.html' %}
+            {% include 'pages/admin_users.html' %}
+            {% include 'pages/admin_history.html' %}
+        </div>
+
+        {% include 'components/footer.html' %}
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+
+</html>

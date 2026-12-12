@@ -1,0 +1,10 @@
+@"
+.env
+.env.*
+venv/
+.venv/
+__pycache__/
+*.pyc
+static/uploads/*
+!static/uploads/.gitkeep
+"@ | Out-File -Encoding utf8 .gitignore

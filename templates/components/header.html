@@ -1,0 +1,84 @@
+<header id="header-beranda" class="page-header border-b border-white/5 bg-black/20 z-40 backdrop-blur-md flex-shrink-0">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex flex-col sm:flex-row justify-between items-center gap-4 sm:gap-0">
+        <div class="flex items-center gap-3">
+            <div class="accent-gradient p-2.5 rounded-xl shadow-lg">
+                <i data-lucide="tomato" class="w-7 h-7 text-white"></i>
+            </div>
+            <h1 class="text-xl sm:text-2xl font-bold text-white tracking-wide">Toma<span
+                    class="text-rose-500">Tech</span></h1>
+        </div>
+        <div class="flex items-center gap-2 sm:gap-4">
+            <button id="about-btn"
+                class="text-gray-400 hover:text-white px-4 py-2 rounded-lg font-medium transition-colors text-sm sm:text-base">
+                Tentang Kami
+            </button>
+            <button id="login-btn"
+                class="premium-button text-white px-6 py-2 rounded-lg font-semibold text-sm sm:text-base">
+                Login
+            </button>
+        </div>
+    </div>
+</header>
+
+<header id="header-tentang"
+    class="page-header hidden border-b border-white/5 bg-black/20 z-40 backdrop-blur-md flex-shrink-0 relative">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex justify-between items-center">
+        <button onclick="navigateTo('beranda')"
+            class="text-gray-400 hover:text-white flex items-center gap-2 transition-colors">
+            <i data-lucide="arrow-left" class="w-5 h-5"></i> Kembali
+        </button>
+        <h1 class="text-lg font-bold text-white absolute left-1/2 -translate-x-1/2">Tentang Kami</h1>
+        <div class="w-20"></div>
+    </div>
+</header>
+
+<header id="header-dashboard"
+    class="page-header hidden border-b border-white/5 bg-black/20 z-40 backdrop-blur-md flex-shrink-0">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+            <i data-lucide="layout-dashboard" class="w-5 h-5 text-rose-500"></i>
+            <h1 class="text-lg font-bold text-white">Dashboard</h1>
+        </div>
+        <button id="logout-btn"
+            class="text-gray-400 hover:text-rose-400 flex items-center gap-2 transition-colors bg-white/5 px-3 py-1.5 rounded-lg text-sm font-medium">
+            <i data-lucide="log-out" class="w-4 h-4"></i> Keluar
+        </button>
+    </div>
+</header>
+
+<header id="header-hasil"
+    class="page-header hidden border-b border-white/5 bg-black/20 z-40 backdrop-blur-md flex-shrink-0 relative">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <button onclick="navigateTo('dashboard')"
+            class="text-gray-400 hover:text-white flex items-center gap-2 transition-colors">
+            <i data-lucide="arrow-left" class="w-5 h-5"></i> Batal
+        </button>
+        <h1 class="text-xl font-bold text-white absolute left-1/2 -translate-x-1/2">Hasil Analisis</h1>
+        <div class="w-20"></div>
+    </div>
+</header>
+
+<header id="header-riwayat"
+    class="page-header hidden border-b border-white/5 bg-black/20 z-40 backdrop-blur-md flex-shrink-0 relative">
+    <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+        <button onclick="navigateTo('dashboard')"
+            class="text-gray-400 hover:text-white flex items-center gap-2 transition-colors">
+            <i data-lucide="arrow-left" class="w-5 h-5"></i> Kembali
+        </button>
+        <h1 class="text-xl font-bold text-white absolute left-1/2 -translate-x-1/2">Riwayat Prediksi</h1>
+        <div class="w-20"></div>
+    </div>
+</header>
+<header id="header-admin-dashboard"
+    class="page-header hidden border-b border-white/5 bg-black/20 z-40 backdrop-blur-md flex-shrink-0">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+            <i data-lucide="shield-check" class="w-5 h-5 text-rose-500"></i>
+            <h1 class="text-lg font-bold text-white">Panel Admin</h1>
+        </div>
+        <button onclick="logout()"
+            class="text-gray-400 hover:text-rose-400 flex items-center gap-2 transition-colors bg-white/5 px-3 py-1.5 rounded-lg text-sm font-medium">
+            <i data-lucide="log-out" class="w-4 h-4"></i> Keluar
+        </button>
+    </div>
+</header>

@@ -1,0 +1,79 @@
+<div id="hasil-page" class="page premium-gradient">
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 w-full animate-slide-up">
+    <div class="grid md:grid-cols-5 gap-8">
+      <div class="md:col-span-2">
+        <div class="premium-card rounded-2xl p-4 sticky top-4">
+          <h3 class="font-semibold text-white mb-3 text-sm uppercase tracking-wider text-gray-400">VISUALISASI DETEKSI (B-BOX)</h3>
+          
+          <div id="preview-image" class="w-full aspect-square bg-black/50 rounded-xl flex items-center justify-center overflow-hidden border border-white/10 shadow-inner relative">
+            <i data-lucide="image" class="w-12 h-12 text-gray-600"></i>
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-rose-500/20 to-transparent w-full h-1/2 animate-[scan_2s_ease-in-out_infinite]"></div>
+          </div> 
+          <div class="mt-4 p-4 bg-white/5 border border-white/10 rounded-xl">
+            <p class="text-xs text-gray-400 font-bold mb-3 tracking-wider uppercase">Keterangan Kelas (B-BOX)</p>
+            <div class="grid grid-cols-2 gap-y-2 text-sm text-gray-300">
+              <div class="flex items-center gap-2"><span class="font-bold text-white bg-black/30 px-2 py-0.5 rounded border border-white/10">M</span> Mentah</div>
+              <div class="flex items-center gap-2"><span class="font-bold text-white bg-black/30 px-2 py-0.5 rounded border border-white/10">SM</span> Setengah Matang</div>
+              <div class="flex items-center gap-2"><span class="font-bold text-white bg-black/30 px-2 py-0.5 rounded border border-white/10">MP</span> Matang Penuh</div>
+              <div class="flex items-center gap-2"><span class="font-bold text-white bg-black/30 px-2 py-0.5 rounded border border-white/10">BC</span> Busuk/Cacat</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="md:col-span-3 space-y-6">
+        <div class="premium-card rounded-2xl p-6 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-rose-500/10 rounded-bl-full -z-10"></div>
+          <h3 class="font-semibold text-white mb-6 text-sm uppercase tracking-wider text-gray-400">Rekapitulasi Deteksi
+          </h3>
+
+          <div id="classification-result" class="space-y-5">
+            <div class="flex items-start justify-between border-b border-white/10 pb-4">
+              <div class="w-full">
+                <span class="text-gray-400 text-sm block mb-2">Hasil Pemindaian Objek Jamak</span>
+                <!-- Menampilkan rekapitulasi banyak tomat (Contoh: Total 15 Buah: 2 Mentah, dll) -->
+                <span id="class-name" class="font-bold text-xl sm:text-2xl text-white leading-snug">Memproses hasil
+                  deteksi...</span>
+              </div>
+              <div id="class-indicator"
+                class="w-10 h-10 rounded-full bg-rose-500 border-4 border-black/50 shadow-[0_0_15px_rgba(244,63,94,0.5)] flex-shrink-0 ml-4">
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between items-center mb-2">
+                <span class="text-sm text-gray-400">Rata-Rata Tingkat Kepercayaan AI</span>
+                <span id="confidence-text" class="text-sm font-bold text-white">0%</span>
+              </div>
+              <div class="w-full bg-black/50 rounded-full h-2.5 border border-white/5 overflow-hidden">
+                <div id="confidence-bar"
+                  class="accent-gradient h-full rounded-full transition-all duration-1000 ease-out" style="width: 0%;">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="premium-card rounded-2xl p-6">
+          <h3 class="font-semibold text-white mb-4 text-sm uppercase tracking-wider text-gray-400">Rekomendasi Manajemen
+            Stok</h3>
+          <div class="flex items-center gap-4 bg-white/5 p-4 rounded-xl border border-white/10">
+            <div class="accent-gradient p-3 rounded-xl shadow-lg">
+              <i data-lucide="calendar-check" class="w-6 h-6 text-white"></i>
+            </div>
+            <div>
+              <p class="text-xs text-gray-400 uppercase tracking-wider mb-0.5">Estimasi Masa Simpan</p>
+              <p id="harvest-estimate" class="font-bold text-xl text-white">Menghitung estimasi...</p>
+            </div>
+          </div>
+        </div>
+
+        <button onclick="saveResult()"
+          class="w-full premium-button text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 shadow-xl text-lg mt-8 mb-8">
+          <i data-lucide="save" class="w-5 h-5"></i> Simpan Hasil Analisis
+        </button>
+      </div>
+    </div>
+  </main>
+</div>
